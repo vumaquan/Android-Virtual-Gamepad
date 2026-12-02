@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top screen frame -->
+    <path
+        android:fillColor="#1F263B"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2"
+        android:pathData="M24,22 L84,22 Q88,22 88,26 L88,50 Q88,52 86,52 L22,52 Q20,52 20,50 L20,26 Q20,22 24,22 Z" />
+    <!-- Bottom gamepad deck -->
+    <path
+        android:fillColor="#11131C"
+        android:strokeColor="#7C4DFF"
+        android:strokeWidth="2"
+        android:pathData="M22,56 L86,56 Q88,56 88,58 L88,82 Q88,86 84,86 L24,86 Q20,86 20,82 L20,58 Q20,56 22,56 Z" />
+    <!-- D-Pad -->
+    <path
+        android:fillColor="#E0E6FF"
+        android:pathData="M34,63 h4 v5 h5 v4 h-5 v5 h-4 v-5 h-5 v-4 h5 z" />
+    <!-- ABXY buttons -->
+    <path android:fillColor="#00E676" android:pathData="M71,63 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path android:fillColor="#FF5252" android:pathData="M77,69 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path android:fillColor="#448AFF" android:pathData="M65,69 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path android:fillColor="#FFD740" android:pathData="M71,75 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <!-- Dual RGB Analog rings -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E040FB"
+        android:strokeWidth="2.2"
+        android:pathData="M45,79 m-4.2,0 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.2"
+        android:pathData="M62,79 m-4.2,0 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0" />
+</vector>

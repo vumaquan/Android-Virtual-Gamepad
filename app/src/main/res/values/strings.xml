@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZFold8 GamePad</string>
+    <string name="dock_title">ZFold8 Controller Dock</string>
+    <string name="top_launcher_title">ZFold8 Top Launcher</string>
+    <string name="ime_name">ZFold8 Virtual GamePad</string>
+    <string name="accessibility_service_label">ZFold8 GamePad Split &amp; Touch Mapper</string>
+    <string name="accessibility_service_description">Hỗ trợ chia đôi màn hình Z Fold 8 (nửa trên Launcher / game full khung, nửa dưới tay cầm ảo) và ánh xạ chạm đa điểm lên nửa màn hình trên.</string>
+</resources>
